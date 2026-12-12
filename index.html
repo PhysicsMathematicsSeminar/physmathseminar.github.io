@@ -49,6 +49,31 @@
 				font-weight:bold;
 				line-height:150%;
 			}
+			.upcoming-events {
+				display: flex;
+				justify-content: center;
+				gap: 20px;
+				margin: 16px 0 24px;
+			}
+			.upcoming-events img {
+				display: block;
+				height: 550px;
+				width: auto;
+			}
+			@media screen and (max-width: 768px) {
+				.upcoming-events {
+					flex-direction: column;
+					align-items: center;
+				}
+				.upcoming-events a {
+					width: 100%;
+					max-width: 450px;
+				}
+				.upcoming-events img {
+					width: 100%;
+					height: auto;
+				}
+			}
 		</style>
 
     </head>
@@ -121,8 +146,13 @@
 
 	<h2>開催予定</h2>
 
-	<div id="slidr-id1" style="margin:0 0 10px 0;">
-		<center><a href="discourse/2027/No1/discourse-in-yokokoku-2027.html"><img src="img/2027/discourse_2027/discourse_2027_yokokoku.png" alt="数物セミナー横国談話会2027ポスター" width="450" /></a></center>
+	<div class="upcoming-events">
+		<a href="camp/camp32.html">
+			<img src="img/2027/camp32/spm32nd_poster.png" alt="第32回 数物セミナー合同合宿の詳細・参加申し込み" />
+		</a>
+		<a href="discourse/2027/No1/discourse-in-yokokoku-2027.html">
+			<img src="img/2027/discourse_2027/discourse_2027_yokokoku.png" alt="数物セミナー横国談話会2027の詳細・参加申し込み" />
+		</a>
 	</div>
 
 
